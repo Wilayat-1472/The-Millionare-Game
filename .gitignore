@@ -1,0 +1,4 @@
+venv/
+--pycacha--/
+*.pyc
+.env
