@@ -2,3 +2,4 @@ venv/
 --pycacha--/
 *.pyc
 .env
+*.pdf
